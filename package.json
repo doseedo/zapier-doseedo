@@ -1,0 +1,25 @@
+{
+  "name": "zapier-doseedo",
+  "version": "0.1.0",
+  "description": "doseedo on Zapier: an original score for a video, sound effects, and any doseedo job, in a Zap.",
+  "main": "index.js",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/doseedo/zapier-doseedo.git"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "validate": "zapier validate"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "zapier-platform-core": "19.3.0"
+  },
+  "devDependencies": {
+    "nock": "15.0.7"
+  }
+}
